@@ -4,7 +4,9 @@ M.Sc. student in **AI and Automation** at University West, Sweden, with **8 year
 
 - 🚗 **Automotive:** OTA update systems, UDS diagnostics, CAN, virtual ECU testing
 - 🤖 **AI:** machine learning, deep learning, computer vision, LLM agents and multi-agent systems
-- 🔐 **Research interest:** vehicle cybersecurity and migration to post-quantum cryptography (PQC)
+- 🔐 **Research interests:**
+  - vehicle cybersecurity and migration to post-quantum cryptography (PQC)
+  - AI agents that migrate legacy ECU software to open software-defined vehicle (SDV) platforms
 - 📍 Gothenburg, Sweden
 
 ### Projects
@@ -21,7 +23,9 @@ M.Sc. student in **AI and Automation** at University West, Sweden, with **8 year
 ### Other work
 
 - **Virtual ECU testing (industry):** building simulated ECU, CAN broker and service-interface agents (UDS, CAN, FIDL) for hardware-free OTA update testing on a virtual automotive platform. Code not public.
-- **Master's thesis (planned 2027):** LLM-assisted cryptographic inventory and post-quantum migration planning for automotive ECU software.
+- **Master's thesis ideas (planned 2027):**
+  - LLM-assisted cryptographic inventory and post-quantum migration planning for automotive ECU software
+  - an AI agent that moves legacy, signal-based ECU functions onto Europe's open SDV platform (Eclipse S-CORE) and checks the migrated function still behaves the same on a virtual ECU
 - **Control systems (MATLAB/Simulink):** feedback linearization, PI cruise control, state feedback and observer design, and dynamic modelling of an XZ robot.
 - **Agentic AI and autonomous systems:** seminar report on the state of the art in agentic AI, its industrial applications, and AI ethics.
 
